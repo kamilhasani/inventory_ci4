@@ -1,0 +1,1571 @@
+DEBUG - 2026-01-11 20:16:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:16:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 20:16:28 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_inventory', 3306, '', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/LoginController.php(17): CodeIgniter\BaseModel->first()
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\LoginController->auth()
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LoginController))
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/LoginController.php(17): CodeIgniter\BaseModel->first()
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\LoginController->auth()
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LoginController))
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#13 {main}
+CRITICAL - 2026-01-11 20:16:28 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: POST, Route: login/auth]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 5 APPPATH/Controllers/LoginController.php(17): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\LoginController->auth()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LoginController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 20:19:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:19:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 20:19:18 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_inventory', 3306, '', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/LoginController.php(17): CodeIgniter\BaseModel->first()
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\LoginController->auth()
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LoginController))
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/LoginController.php(17): CodeIgniter\BaseModel->first()
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\LoginController->auth()
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LoginController))
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#13 {main}
+CRITICAL - 2026-01-11 20:19:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: POST, Route: login/auth]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 5 APPPATH/Controllers/LoginController.php(17): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\LoginController->auth()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LoginController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 20:19:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:20:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 20:20:05 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_inventory', 3306, '', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/LoginController.php(17): CodeIgniter\BaseModel->first()
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\LoginController->auth()
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LoginController))
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/LoginController.php(17): CodeIgniter\BaseModel->first()
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\LoginController->auth()
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LoginController))
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#13 {main}
+CRITICAL - 2026-01-11 20:20:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: POST, Route: login/auth]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 5 APPPATH/Controllers/LoginController.php(17): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\LoginController->auth()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LoginController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 20:21:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:21:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:21:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:21:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:24:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:24:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-11 20:27:04 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "reports/monthly.php"
+[Method: GET, Route: report/monthly]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('reports/monthly.php')
+ 2 SYSTEMPATH/Common.php(1199): CodeIgniter\View\View->render('reports/monthly', [], true)
+ 3 APPPATH/Controllers/ReportController.php(11): view('reports/monthly', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ReportController->monthly()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 20:31:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:32:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:36:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:36:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:37:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:37:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:37:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 20:38:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-11 20:59:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "reports/report_pdf.php"
+[Method: GET, Route: report/download]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('reports/report_pdf.php')
+ 2 SYSTEMPATH/Common.php(1199): CodeIgniter\View\View->render('reports/report_pdf', [], true)
+ 3 APPPATH/Controllers/ReportController.php(35): view('reports/report_pdf', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ReportController->download()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:31:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:32:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:34:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:35:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:35:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:37:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:38:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:38:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:38:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:40:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:40:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:40:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:41:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:47:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:47:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:48:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 21:48:04 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(64): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->update('12')
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 21:48:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/update/12]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(64): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->update('12')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:48:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'tes32\', \'2026-01-11 21:48:04\', \'2026-01-11 21:48:04\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'tes32\', \'2026-01-11 21:48:04\', \'2026-01-11 21:48:04\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(64): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->update('12')
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:48:04 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'tes32\', \'2026-01-11 21:48:04\', \'2026-01-11 21:48:04\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'tes32\', \'2026-01-11 21:48:04\', \'2026-01-11 21:48:04\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'tes32\', \'2026-01-11 21:48:04\', \'2026-01-11 21:48:04\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(64): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->update('12')
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:48:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 21:48:19 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(64): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->update('12')
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 21:48:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/update/12]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(64): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->update('12')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:48:19 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'tes32\', \'2026-01-11 21:48:19\', \'2026-01-11 21:48:19\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'tes32\', \'2026-01-11 21:48:19\', \'2026-01-11 21:48:19\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(64): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->update('12')
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:48:19 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'tes32\', \'2026-01-11 21:48:19\', \'2026-01-11 21:48:19\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'tes32\', \'2026-01-11 21:48:19\', \'2026-01-11 21:48:19\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'tes32\', \'2026-01-11 21:48:19\', \'2026-01-11 21:48:19\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(64): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->update('12')
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:48:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 21:48:30 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(39): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->store()
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 21:48:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/store]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:48:30 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'w\', \'2026-01-11 21:48:30\', \'2026-01-11 21:48:30\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'w\', \'2026-01-11 21:48:30\', \'2026-01-11 21:48:30\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:48:30 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'w\', \'2026-01-11 21:48:30\', \'2026-01-11 21:48:30\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'w\', \'2026-01-11 21:48:30\', \'2026-01-11 21:48:30\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'w\', \'2026-01-11 21:48:30\', \'2026-01-11 21:48:30\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:51:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 21:51:15 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(39): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->store()
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 21:51:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/store]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:51:15 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'w\', \'2026-01-11 21:51:15\', \'2026-01-11 21:51:15\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'w\', \'2026-01-11 21:51:15\', \'2026-01-11 21:51:15\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:51:15 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'w\', \'2026-01-11 21:51:15\', \'2026-01-11 21:51:15\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'w\', \'2026-01-11 21:51:15\', \'2026-01-11 21:51:15\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'w\', \'2026-01-11 21:51:15\', \'2026-01-11 21:51:15\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:51:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:51:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:51:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:51:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:51:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 21:51:32 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(39): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->store()
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 21:51:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/store]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:51:32 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'tesss\', \'2026-01-11 21:51:32\', \'2026-01-11 21:51:32\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'tesss\', \'2026-01-11 21:51:32\', \'2026-01-11 21:51:32\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:51:32 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'tesss\', \'2026-01-11 21:51:32\', \'2026-01-11 21:51:32\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'tesss\', \'2026-01-11 21:51:32\', \'2026-01-11 21:51:32\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'tesss\', \'2026-01-11 21:51:32\', \'2026-01-11 21:51:32\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:55:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 21:55:18 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(39): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->store()
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 21:55:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/store]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:55:18 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'tesss\', \'2026-01-11 21:55:18\', \'2026-01-11 21:55:18\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'tesss\', \'2026-01-11 21:55:18\', \'2026-01-11 21:55:18\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:55:18 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'tesss\', \'2026-01-11 21:55:18\', \'2026-01-11 21:55:18\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'tesss\', \'2026-01-11 21:55:18\', \'2026-01-11 21:55:18\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'tesss\', \'2026-01-11 21:55:18\', \'2026-01-11 21:55:18\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:55:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-11 21:55:20 --> ErrorException: Undefined array key "sold_at"
+[Method: GET, Route: products]
+in APPPATH/Views/products/index.php on line 39.
+ 1 APPPATH/Views/products/index.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "sold_at"', '/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php', 39)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1199): CodeIgniter\View\View->render('products/index', [], true)
+ 5 APPPATH/Controllers/ProductController.php(21): view('products/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:55:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-11 21:55:20 --> ErrorException: Undefined array key "sold_at"
+[Method: GET, Route: products]
+in APPPATH/Views/products/index.php on line 39.
+ 1 APPPATH/Views/products/index.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "sold_at"', '/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php', 39)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1199): CodeIgniter\View\View->render('products/index', [], true)
+ 5 APPPATH/Controllers/ProductController.php(21): view('products/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:55:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-11 21:55:23 --> ErrorException: Undefined array key "sold_at"
+[Method: GET, Route: products]
+in APPPATH/Views/products/index.php on line 39.
+ 1 APPPATH/Views/products/index.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "sold_at"', '/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php', 39)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1199): CodeIgniter\View\View->render('products/index', [], true)
+ 5 APPPATH/Controllers/ProductController.php(21): view('products/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:55:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-11 21:55:25 --> ErrorException: Undefined array key "sold_at"
+[Method: GET, Route: products]
+in APPPATH/Views/products/index.php on line 39.
+ 1 APPPATH/Views/products/index.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "sold_at"', '/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php', 39)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1199): CodeIgniter\View\View->render('products/index', [], true)
+ 5 APPPATH/Controllers/ProductController.php(21): view('products/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:55:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-11 21:55:28 --> ErrorException: Undefined array key "sold_at"
+[Method: GET, Route: products]
+in APPPATH/Views/products/index.php on line 39.
+ 1 APPPATH/Views/products/index.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "sold_at"', '/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php', 39)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1199): CodeIgniter\View\View->render('products/index', [], true)
+ 5 APPPATH/Controllers/ProductController.php(21): view('products/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:55:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-11 21:55:29 --> ErrorException: Undefined array key "sold_at"
+[Method: GET, Route: products]
+in APPPATH/Views/products/index.php on line 39.
+ 1 APPPATH/Views/products/index.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "sold_at"', '/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php', 39)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1199): CodeIgniter\View\View->render('products/index', [], true)
+ 5 APPPATH/Controllers/ProductController.php(21): view('products/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:55:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-11 21:55:29 --> ErrorException: Undefined array key "sold_at"
+[Method: GET, Route: products]
+in APPPATH/Views/products/index.php on line 39.
+ 1 APPPATH/Views/products/index.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "sold_at"', '/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php', 39)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1199): CodeIgniter\View\View->render('products/index', [], true)
+ 5 APPPATH/Controllers/ProductController.php(21): view('products/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:55:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-11 21:55:34 --> ErrorException: Undefined array key "sold_at"
+[Method: GET, Route: products]
+in APPPATH/Views/products/index.php on line 39.
+ 1 APPPATH/Views/products/index.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "sold_at"', '/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php', 39)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Views/products/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1199): CodeIgniter\View\View->render('products/index', [], true)
+ 5 APPPATH/Controllers/ProductController.php(21): view('products/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:56:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:56:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:58:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:58:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 21:58:25 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(39): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->store()
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 21:58:25 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/store]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:58:25 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'bakekok\', \'2026-01-11 21:58:25\', \'2026-01-11 21:58:25\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'bakekok\', \'2026-01-11 21:58:25\', \'2026-01-11 21:58:25\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:58:25 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'bakekok\', \'2026-01-11 21:58:25\', \'2026-01-11 21:58:25\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'bakekok\', \'2026-01-11 21:58:25\', \'2026-01-11 21:58:25\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'bakekok\', \'2026-01-11 21:58:25\', \'2026-01-11 21:58:25\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 21:59:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 21:59:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 21:59:42 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(39): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->store()
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 21:59:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/store]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:59:42 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'a\', \'2026-01-11 21:59:42\', \'2026-01-11 21:59:42\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'a\', \'2026-01-11 21:59:42\', \'2026-01-11 21:59:42\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 21:59:42 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'a\', \'2026-01-11 21:59:42\', \'2026-01-11 21:59:42\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'a\', \'2026-01-11 21:59:42\', \'2026-01-11 21:59:42\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'a\', \'2026-01-11 21:59:42\', \'2026-01-11 21:59:42\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 22:00:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 22:00:24 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(39): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->store()
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 22:00:24 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/store]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:00:24 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'a\', \'2026-01-11 22:00:24\', \'2026-01-11 22:00:24\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'a\', \'2026-01-11 22:00:24\', \'2026-01-11 22:00:24\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:00:24 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'a\', \'2026-01-11 22:00:24\', \'2026-01-11 22:00:24\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'a\', \'2026-01-11 22:00:24\', \'2026-01-11 22:00:24\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'a\', \'2026-01-11 22:00:24\', \'2026-01-11 22:00:24\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 22:03:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:03:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:04:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 22:04:10 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(39): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->store()
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 22:04:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/store]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:04:10 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'last\', \'2026-01-11 22:04:10\', \'2026-01-11 22:04:10\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'last\', \'2026-01-11 22:04:10\', \'2026-01-11 22:04:10\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:04:10 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'last\', \'2026-01-11 22:04:10\', \'2026-01-11 22:04:10\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'last\', \'2026-01-11 22:04:10\', \'2026-01-11 22:04:10\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Tambah\', \'last\', \'2026-01-11 22:04:10\', \'2026-01-11 22:04:10\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(39): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->store()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 22:06:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:06:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:07:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:07:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:08:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:09:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:12:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:13:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:13:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:13:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:13:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 22:13:50 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(82): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->delete('19')
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 22:13:50 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/delete/19]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(82): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->delete('19')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:13:50 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'a\', \'2026-01-11 22:13:50\', \'2026-01-11 22:13:50\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'a\', \'2026-01-11 22:13:50\', \'2026-01-11 22:13:50\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(82): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->delete('19')
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:13:50 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'a\', \'2026-01-11 22:13:50\', \'2026-01-11 22:13:50\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'a\', \'2026-01-11 22:13:50\', \'2026-01-11 22:13:50\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'a\', \'2026-01-11 22:13:50\', \'2026-01-11 22:13:50\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(82): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->delete('19')
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 22:15:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:16:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:16:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 22:16:05 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(82): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->delete('17')
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 22:16:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/delete/17]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(82): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->delete('17')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:16:05 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'bakekok\', \'2026-01-11 22:16:05\', \'2026-01-11 22:16:05\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'bakekok\', \'2026-01-11 22:16:05\', \'2026-01-11 22:16:05\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(82): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->delete('17')
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:16:05 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'bakekok\', \'2026-01-11 22:16:05\', \'2026-01-11 22:16:05\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'bakekok\', \'2026-01-11 22:16:05\', \'2026-01-11 22:16:05\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'bakekok\', \'2026-01-11 22:16:05\', \'2026-01-11 22:16:05\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(82): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->delete('17')
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 22:22:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:22:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 22:22:57 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(64): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->update('21')
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 22:22:57 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/update/21]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(64): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->update('21')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:22:57 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'hj last\', \'2026-01-11 22:22:57\', \'2026-01-11 22:22:57\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'hj last\', \'2026-01-11 22:22:57\', \'2026-01-11 22:22:57\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(64): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->update('21')
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:22:57 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'hj last\', \'2026-01-11 22:22:57\', \'2026-01-11 22:22:57\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'hj last\', \'2026-01-11 22:22:57\', \'2026-01-11 22:22:57\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'hj last\', \'2026-01-11 22:22:57\', \'2026-01-11 22:22:57\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(64): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->update('21')
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 22:27:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:27:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:27:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 22:27:21 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(82): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->delete('21')
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 22:27:21 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/delete/21]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(82): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->delete('21')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:27:21 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'hj last\', \'2026-01-11 22:27:21\', \'2026-01-11 22:27:21\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'hj last\', \'2026-01-11 22:27:21\', \'2026-01-11 22:27:21\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(82): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->delete('21')
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:27:21 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'hj last\', \'2026-01-11 22:27:21\', \'2026-01-11 22:27:21\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'hj last\', \'2026-01-11 22:27:21\', \'2026-01-11 22:27:21\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Delete\', \'hj last\', \'2026-01-11 22:27:21\', \'2026-01-11 22:27:21\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(82): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->delete('21')
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 22:27:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 22:27:33 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `lo...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `lo...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `lo...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `lo...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ProductController.php(64): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ProductController->update('21')
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2026-01-11 22:27:33 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: products/update/21]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ProductController.php(64): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->update('21')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:27:33 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'hj last bender\', \'2026-01-11 22:27:33\', \'2026-01-11 22:27:33\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'hj last bender\', \'2026-01-11 22:27:33\', \'2026-01-11 22:27:33\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/ProductController.php(64): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->update('21')
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:27:33 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'hj last bender\', \'2026-01-11 22:27:33\', \'2026-01-11 22:27:33\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'hj last bender\', \'2026-01-11 22:27:33\', \'2026-01-11 22:27:33\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (\'admin\', \'Update\', \'hj last bender\', \'2026-01-11 22:27:33\', \'2026-01-11 22:27:33\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `logs` (`user`, `action`, `product_name`, `created_at`, `updated_at`) VALUES (:user:, :action:, :product_name:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/ProductController.php(64): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductController->update('21')
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 22:29:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:29:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:29:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:29:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:29:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:29:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:29:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:30:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:30:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:30:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:30:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:31:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:31:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:31:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:31:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-11 22:32:57 --> mysqli_sql_exception: Unknown column 'sold_at' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ReportController.php(17): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ReportController->report()
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#14 {main}
+CRITICAL - 2026-01-11 22:32:57 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'sold_at' in 'where clause'
+[Method: GET, Route: report]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = :MONTH(sold_at):
+AND YEAR(sold_at) = :YEAR(sold_at):', [...], false)
+ 2 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH/Controllers/ReportController.php(17): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ReportController->report()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:32:57 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'sold_at' in 'where clause'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = \'01\'
+AND YEAR(sold_at) = \'2026\'')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = \'01\'
+AND YEAR(sold_at) = \'2026\'')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = :MONTH(sold_at):
+AND YEAR(sold_at) = :YEAR(sold_at):', [...], false)
+ 4 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH/Controllers/ReportController.php(17): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ReportController->report()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:32:57 --> [Caused by] mysqli_sql_exception: Unknown column 'sold_at' in 'where clause'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = \'01\'
+AND YEAR(sold_at) = \'2026\'', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = \'01\'
+AND YEAR(sold_at) = \'2026\'')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = \'01\'
+AND YEAR(sold_at) = \'2026\'')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = :MONTH(sold_at):
+AND YEAR(sold_at) = :YEAR(sold_at):', [...], false)
+ 5 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH/Controllers/ReportController.php(17): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ReportController->report()
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+ERROR - 2026-01-11 22:32:59 --> mysqli_sql_exception: Unknown column 'sold_at' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/MySQLi/Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/app/Controllers/ReportController.php(17): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(933): App\Controllers\ReportController->report()
+#8 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+#9 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 /Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/system/rewrite.php(44): require_once('/Applications/X...')
+#14 {main}
+CRITICAL - 2026-01-11 22:32:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'sold_at' in 'where clause'
+[Method: GET, Route: report]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = :MONTH(sold_at):
+AND YEAR(sold_at) = :YEAR(sold_at):', [...], false)
+ 2 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH/Controllers/ReportController.php(17): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ReportController->report()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:32:59 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'sold_at' in 'where clause'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = \'01\'
+AND YEAR(sold_at) = \'2026\'')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = \'01\'
+AND YEAR(sold_at) = \'2026\'')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = :MONTH(sold_at):
+AND YEAR(sold_at) = :YEAR(sold_at):', [...], false)
+ 4 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH/Controllers/ReportController.php(17): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ReportController->report()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+CRITICAL - 2026-01-11 22:32:59 --> [Caused by] mysqli_sql_exception: Unknown column 'sold_at' in 'where clause'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = \'01\'
+AND YEAR(sold_at) = \'2026\'', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = \'01\'
+AND YEAR(sold_at) = \'2026\'')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = \'01\'
+AND YEAR(sold_at) = \'2026\'')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `products`
+WHERE MONTH(sold_at) = :MONTH(sold_at):
+AND YEAR(sold_at) = :YEAR(sold_at):', [...], false)
+ 5 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH/Controllers/ReportController.php(17): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ReportController->report()
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/inventory_ci4/public/index.php')
+DEBUG - 2026-01-11 22:33:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:33:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:33:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:38:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-11 22:38:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
